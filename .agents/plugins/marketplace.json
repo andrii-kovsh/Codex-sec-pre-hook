@@ -1,0 +1,20 @@
+{
+  "name": "local-prompt-guard-marketplace",
+  "interface": {
+    "displayName": "Local Prompt Guard Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "prompt-guard",
+      "source": {
+        "source": "local",
+        "path": "./plugins/prompt-guard"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Engineering"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "prompt-guard",
+  "version": "0.1.0",
+  "description": "Local deterministic prompt policy gate and advisory CLI for Codex workflows.",
+  "type": "module",
+  "bin": {
+    "prompt-guard": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "evidence": "node scripts/run-evidence.js"
+  },
+  "keywords": [
+    "prompt",
+    "security",
+    "codex",
+    "policy"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  }
+}
