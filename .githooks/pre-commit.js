@@ -7,6 +7,7 @@ import { getPromptAdvice } from '../src/advice.js';
 
 const CHECK_EXTENSIONS = new Set(['.md', '.prompt', '.json', '.yaml', '.yml']);
 const CHECK_NAMES = new Set(['.env.example']);
+const ADVICE_EXTENSIONS = new Set(['.md', '.prompt']);
 
 const files = execFileSync('git', ['diff', '--cached', '--name-only', '--diff-filter=ACMR'], { encoding: 'utf8' })
   .split(/\r?\n/)
@@ -20,7 +21,8 @@ for (const file of files) {
   if (!existsSync(path)) continue;
   const text = readFileSync(path, 'utf8');
   const policy = checkPrompt(text, { includeMatches: false });
-  const advice = getPromptAdvice(text);
+  const shouldPrintAdvice = ADVICE_EXTENSIONS.has(extname(file).toLowerCase());
+  const advice = shouldPrintAdvice ? getPromptAdvice(text) : { advice: [] };
 
   if (policy.blocking) {
     blocked = true;
