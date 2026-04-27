@@ -1,0 +1,37 @@
+{
+  "name": "prompt-guard",
+  "version": "0.1.0",
+  "description": "Local deterministic prompt policy gate and non-blocking prompt advice for Codex workflows.",
+  "author": {
+    "name": "Local"
+  },
+  "homepage": "https://example.local/prompt-guard",
+  "repository": "https://example.local/prompt-guard",
+  "license": "UNLICENSED",
+  "keywords": [
+    "prompt",
+    "security",
+    "policy",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Prompt Guard",
+    "shortDescription": "Check prompts for sensitive data and injection risk",
+    "longDescription": "Runs local deterministic prompt checks before risky Codex actions and gives non-blocking prompt-quality advice.",
+    "developerName": "Local",
+    "category": "Engineering",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://example.local/prompt-guard",
+    "privacyPolicyURL": "https://example.local/prompt-guard/privacy",
+    "termsOfServiceURL": "https://example.local/prompt-guard/terms",
+    "defaultPrompt": [
+      "Check this prompt for security risks",
+      "Give non-blocking advice for this prompt"
+    ],
+    "brandColor": "#334155",
+    "screenshots": []
+  }
+}
